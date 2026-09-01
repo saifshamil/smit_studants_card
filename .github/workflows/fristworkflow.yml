@@ -1,0 +1,10 @@
+name: frist Workflow
+on : workflow_dispatch
+jobs:
+  frist-job :
+     runs-on: ubuntu-latest
+     steps:
+         name: Hello Github Action
+         run: echo "frist work flow"
+         name: by github Action
+        run: echo "github Action"     
